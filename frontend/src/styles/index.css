@@ -1,0 +1,20 @@
+/* stylelint-disable at-rule-no-unknown */
+/*
+  Tailwind directives and @apply are processed by PostCSS/Tailwind at build time.
+  Disable stylelint here to avoid editor-level unknown at-rule errors.
+*/
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind base;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind components;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  /* stylelint-disable-next-line at-rule-no-unknown */
+  @apply bg-slate-950 text-slate-100 antialiased;
+}

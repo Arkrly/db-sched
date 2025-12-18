@@ -1,0 +1,2 @@
+export const QUERY_TYPES = ['SELECT', 'INSERT', 'UPDATE', 'DELETE', 'DDL'];
+export const NODE_STATUSES = ['ONLINE', 'OFFLINE', 'PAUSED', 'MAINTENANCE'];
